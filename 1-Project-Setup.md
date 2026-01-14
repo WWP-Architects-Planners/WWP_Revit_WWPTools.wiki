@@ -4,7 +4,7 @@ This page documents the tools found under this WWPTools panel.
 
 ## Line Type Tool
 Location: WWPTools > 1. Project Setup > Line Type Tool
-Icon: ![Line Type Tool icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/1. Project Setup.panel/Add Line Type.pushbutton/icon.png)
+Icon: ![Line Type Tool icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/1.%20Project%20Setup.panel/Add%20Line%20Type.pushbutton/icon.png)
 Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Add all standard line types/patterns to your proejct. The file is located at "N:\Library\Design Software\Autodesk\Revit\Templates\Line Types\Linetypes.xlsm"
 How to use:
@@ -12,7 +12,7 @@ How to use:
 2. Review the results and undo if needed.
 
 ## Add Project Parameter (Pulldown)
-Icon: ![Add Project Parameter icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/1. Project Setup.panel/Add Project Parameter.pulldown/icon.png)
+Icon: ![Add Project Parameter icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/1.%20Project%20Setup.panel/Add%20Project%20Parameter.pulldown/icon.png)
 Purpose: Import project parameters or create templates
 
 ### Create Template
@@ -35,7 +35,7 @@ How to use:
 3. Review the results and undo if needed.
 
 ## Levels Setup (Pulldown)
-Icon: ![Levels Setup icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/1. Project Setup.panel/levelsetup.pulldown/icon.png)
+Icon: ![Levels Setup icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/1.%20Project%20Setup.panel/levelsetup.pulldown/icon.png)
 Purpose: Manage Levels
 
 ### Levels Setup

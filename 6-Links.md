@@ -4,7 +4,7 @@ This page documents the tools found under this WWPTools panel.
 
 ## ACC
 Location: WWPTools > 6. Links > ACC
-Icon: ![ACC icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/6. Links.panel/col1.stack/Autodesk Construction Cloud.urlbutton/icon.png)
+Icon: ![ACC icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/6.%20Links.panel/col1.stack/Autodesk%20Construction%20Cloud.urlbutton/icon.png)
 Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Opens https://acc.autodesk.com/projects.
 How to use:
@@ -13,7 +13,7 @@ How to use:
 
 ## Miro Board
 Location: WWPTools > 6. Links > Miro Board
-Icon: ![Miro Board icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/6. Links.panel/col1.stack/Miro.urlbutton/icon.png)
+Icon: ![Miro Board icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/6.%20Links.panel/col1.stack/Miro.urlbutton/icon.png)
 Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Opens https://miro.com/app/dashboard/.
 How to use:
@@ -22,7 +22,7 @@ How to use:
 
 ## WW+P Website
 Location: WWPTools > 6. Links > WW+P Website
-Icon: ![WW+P Website icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/6. Links.panel/About us.urlbutton/icon.png)
+Icon: ![WW+P Website icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/6.%20Links.panel/About%20us.urlbutton/icon.png)
 Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Opens https://wwparchitects.com.
 How to use:
@@ -30,7 +30,7 @@ How to use:
 2. Use your browser to navigate and bookmark as needed.
 
 ## Gitbook (Pulldown)
-Icon: ![Gitbook icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/6. Links.panel/col1.stack/Gitbook.pulldown/icon.png)
+Icon: ![Gitbook icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/6.%20Links.panel/col1.stack/Gitbook.pulldown/icon.png)
 Purpose: Group of related tools.
 
 ### 1-Office Wide

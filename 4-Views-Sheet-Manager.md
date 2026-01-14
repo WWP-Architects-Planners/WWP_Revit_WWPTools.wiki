@@ -4,7 +4,7 @@ This page documents the tools found under this WWPTools panel.
 
 ## Duplicate Views
 Location: WWPTools > 4. Views Sheet Manager > Duplicate Views
-Icon: ![Duplicate Views icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4. Views Sheet Manager.panel/DuplicateView.pushbutton/icon.png)
+Icon: ![Duplicate Views icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4.%20Views%20Sheet%20Manager.panel/DuplicateView.pushbutton/icon.png)
 Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: dupilicate selected views with new name, you can choose a text to replace with new name. if you leave it empty, it will be just '- copy'
 How to use:
@@ -14,7 +14,7 @@ How to use:
 
 ## Replace View Name
 Location: WWPTools > 4. Views Sheet Manager > Replace View Name
-Icon: ![Replace View Name icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4. Views Sheet Manager.panel/FindReplaceName.pushbutton/icon.png)
+Icon: ![Replace View Name icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4.%20Views%20Sheet%20Manager.panel/FindReplaceName.pushbutton/icon.png)
 Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Find and replace text from Element.name, such as view names, type names, etc.
 How to use:
@@ -23,7 +23,7 @@ How to use:
 
 ## Schedules to Excel/CSV
 Location: WWPTools > 4. Views Sheet Manager > Schedules to Excel/CSV
-Icon: ![Schedules to Excel/CSV icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4. Views Sheet Manager.panel/Export2Ex.pushbutton/icon.png)
+Icon: ![Schedules to Excel/CSV icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4.%20Views%20Sheet%20Manager.panel/Export2Ex.pushbutton/icon.png)
 Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Publish existing schedules to excel file sheets or csv files.
 How to use:
@@ -35,7 +35,7 @@ How to use:
 
 ## Sheets Renumber
 Location: WWPTools > 4. Views Sheet Manager > Sheets Renumber
-Icon: ![Sheets Renumber icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4. Views Sheet Manager.panel/SheetReNumber.pushbutton/icon.png)
+Icon: ![Sheets Renumber icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4.%20Views%20Sheet%20Manager.panel/SheetReNumber.pushbutton/icon.png)
 Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Renumber selected set of Sheets
 How to use:
@@ -45,7 +45,7 @@ How to use:
 4. Review the results and undo if needed.
 
 ## Purge Views/Sheets (Pulldown)
-Icon: ![Purge Views/Sheets icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4. Views Sheet Manager.panel/DeleteViews.pulldown/icon.png)
+Icon: ![Purge Views/Sheets icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4.%20Views%20Sheet%20Manager.panel/DeleteViews.pulldown/icon.png)
 Purpose: Cleanup the Documents for Views not on Sheet & Selected Sheets
 
 ### Clean Selected Sheet sets & Views
@@ -68,7 +68,7 @@ How to use:
 3. Review the results and undo if needed.
 
 ## Sheets Manager (Pulldown)
-Icon: ![Sheets Manager icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4. Views Sheet Manager.panel/SheetManager.pulldown/icon.png)
+Icon: ![Sheets Manager icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4.%20Views%20Sheet%20Manager.panel/SheetManager.pulldown/icon.png)
 Purpose: Sheet duplicate or delete
 
 ### Delete Current Selected Sheet and its views

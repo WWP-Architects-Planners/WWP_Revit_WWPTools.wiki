@@ -4,7 +4,7 @@ This page documents the tools found under this WWPTools panel.
 
 ## Copy Color Scheme
 Location: WWPTools > 3. Project Management > Copy Color Scheme
-Icon: ![Copy Color Scheme icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3. Project Management.panel/CopyColorScheme.pushbutton/icon.png)
+Icon: ![Copy Color Scheme icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/CopyColorScheme.pushbutton/icon.png)
 Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Copy Color scheme from one to others
 How to use:
@@ -13,7 +13,7 @@ How to use:
 
 ## Copy Parameter
 Location: WWPTools > 3. Project Management > Copy Parameter
-Icon: ![Copy Parameter icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3. Project Management.panel/CopyParameter.pushbutton/icon.png)
+Icon: ![Copy Parameter icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/CopyParameter.pushbutton/icon.png)
 Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Copy and Paste Parameter value from source to target.(same elements)
 How to use:
@@ -22,7 +22,7 @@ How to use:
 
 ## Parking Count in Room
 Location: WWPTools > 3. Project Management > Parking Count in Room
-Icon: ![Parking Count in Room icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3. Project Management.panel/ParkingtoRoom.pushbutton/icon.png)
+Icon: ![Parking Count in Room icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/ParkingtoRoom.pushbutton/icon.png)
 Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Publish Parking elements count to associated rooms in CURRENT VIEW
 How to use:
@@ -32,7 +32,7 @@ How to use:
 
 ## Replace Type Name
 Location: WWPTools > 3. Project Management > Replace Type Name
-Icon: ![Replace Type Name icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3. Project Management.panel/FindReplaceTypeName.pushbutton/icon.png)
+Icon: ![Replace Type Name icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/FindReplaceTypeName.pushbutton/icon.png)
 Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Find and replace text from Type Name.
 How to use:
@@ -41,7 +41,7 @@ How to use:
 
 ## Sheet Scale Updater
 Location: WWPTools > 3. Project Management > Sheet Scale Updater
-Icon: ![Sheet Scale Updater icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3. Project Management.panel/SheetScaleUpdater.pushbutton/icon.png)
+Icon: ![Sheet Scale Updater icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/SheetScaleUpdater.pushbutton/icon.png)
 Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Update titleblock Sheet Scale parameter from sheet views
 How to use:
@@ -50,7 +50,7 @@ How to use:
 3. Review the results and undo if needed.
 
 ## AutoFill WWP_Area (Pulldown)
-Icon: ![AutoFill WWP_Area icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3. Project Management.panel/WWP_Area.pulldown/icon.png)
+Icon: ![AutoFill WWP_Area icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/WWP_Area.pulldown/icon.png)
 Purpose: Group of related tools.
 
 ### AutoFill ALL WWP_Area
@@ -71,7 +71,7 @@ How to use:
 3. Review the results and undo if needed.
 
 ## Copy Filters (Pulldown)
-Icon: ![Copy Filters icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3. Project Management.panel/CopyFilter.pulldown/icon.png)
+Icon: ![Copy Filters icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/CopyFilter.pulldown/icon.png)
 Purpose: Copy filter graphic overrides from one template to another
 
 ### Copy Current Filters to Multiple Templates
@@ -101,7 +101,7 @@ How to use:
 2. Review the results and undo if needed.
 
 ## Door Tool (Pulldown)
-Icon: ![Door Tool icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3. Project Management.panel/DoorTool.pulldown/icon.png)
+Icon: ![Door Tool icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/DoorTool.pulldown/icon.png)
 Purpose: Useful tool for Doors
 
 ### Door Type Duplicator
@@ -145,7 +145,7 @@ How to use:
 4. Review the results and undo if needed.
 
 ## Fire Rating Tool (Pulldown)
-Icon: ![Fire Rating Tool icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3. Project Management.panel/Firerating.pulldown/icon.png)
+Icon: ![Fire Rating Tool icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/Firerating.pulldown/icon.png)
 Purpose: Create lines from fire rating of walls based on their center lines
 
 ### Clear All fire rating lines in Current View
@@ -210,7 +210,7 @@ How to use:
 4. Review the results and undo if needed.
 
 ## Marketing View Maker (Pulldown)
-Icon: ![Marketing View Maker icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3. Project Management.panel/Suite Plan Tool.pulldown/icon.png)
+Icon: ![Marketing View Maker icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/Suite%20Plan%20Tool.pulldown/icon.png)
 Purpose: Create marketing views (* Only works on Revit 2023, Revit 2024 + )
 
 ### Make MULTIPLE KeyPlans from Selected Area
@@ -232,7 +232,7 @@ How to use:
 4. Review the results and undo if needed.
 
 ## Project Stat Manager (Pulldown)
-Icon: ![Project Stat Manager icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3. Project Management.panel/ProjectStat.pulldown/icon.png)
+Icon: ![Project Stat Manager icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/ProjectStat.pulldown/icon.png)
 Purpose: Manage the stat in the project, and export the schedules.
 
 ### Projectsetup
