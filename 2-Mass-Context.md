@@ -5,7 +5,7 @@ This page documents the tools found under this WWPTools panel.
 ## Bulk Rename Materials
 Location: WWPTools > 2. Mass Context > Bulk Rename Materials
 Icon: ![Bulk Rename Materials icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/2. Mass Context.panel/RenameMaterials.pushbutton/icon.png)
-Screenshot: (Add later)
+Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Find/replace text across all material names in the current model.
 How to use:
 1. Run the tool from the WWPTools tab and follow any prompts.
@@ -14,7 +14,7 @@ How to use:
 ## CAD Line Tool
 Location: WWPTools > 2. Mass Context > CAD Line Tool
 Icon: ![CAD Line Tool icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/2. Mass Context.panel/DetailLineCAD.pushbutton/icon.png)
-Screenshot: (Add later)
+Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Convert a layer of CAD lines to mapped revit Detail lines as a group for each selected layer
 How to use:
 1. Select the target elements before running the tool.
@@ -24,7 +24,7 @@ How to use:
 ## Random Tree
 Location: WWPTools > 2. Mass Context > Random Tree
 Icon: ![Random Tree icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/2. Mass Context.panel/RandomPlants.pushbutton/icon.png)
-Screenshot: (Add later)
+Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Randomly rotate the trees and set different sizes.
 How to use:
 1. Run the tool from the WWPTools tab and follow any prompts.
@@ -33,7 +33,7 @@ How to use:
 ## Sync Mass Tool
 Location: WWPTools > 2. Mass Context > Sync Mass Tool
 Icon: ![Sync Mass Tool icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/2. Mass Context.panel/MassIDTool.pushbutton/icon.png)
-Screenshot: (Add later)
+Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Sync data among area plans with the same block name to Mass and Mass Floor, along with the NET SITE AREA.
 How to use:
 1. Run the tool from the WWPTools tab and follow any prompts.
@@ -45,7 +45,7 @@ Purpose: Create context building based on OSM/CAD file.
 
 ### Building Importer
 Location: WWPTools > 2. Mass Context > Context Builder > Building Importer
-Screenshot: (Add later)
+Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Create context building based on OSM file.
 How to use:
 1. Run the tool from the WWPTools tab and follow any prompts.
@@ -53,7 +53,7 @@ How to use:
 
 ### CADBuilder
 Location: WWPTools > 2. Mass Context > Context Builder > CADBuilder
-Screenshot: (Add later)
+Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: No tooltip is defined yet.
 How to use:
 1. Run the tool from the WWPTools tab and follow any prompts.
@@ -61,7 +61,7 @@ How to use:
 
 ### CADBuilder2023
 Location: WWPTools > 2. Mass Context > Context Builder > CADBuilder2023
-Screenshot: (Add later)
+Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: No tooltip is defined yet.
 How to use:
 1. Run the tool from the WWPTools tab and follow any prompts.
@@ -69,7 +69,7 @@ How to use:
 
 ### Roads Importer
 Location: WWPTools > 2. Mass Context > Context Builder > Roads Importer
-Screenshot: (Add later)
+Screenshot: ![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
 Purpose: Create context Roads and parks based on OSM file.
 How to use:
 1. Run the tool from the WWPTools tab and follow any prompts.
