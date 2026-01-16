@@ -1,27 +1,65 @@
-# 5. Revit Cleanup
+﻿---
+description: >-
+  Reference for WWPTools cleanup utilities (Project Cleaner for
+  caches/temp/local files and Wipe Schema for removing stale Revit schema data).
+icon: broom
+---
+
+# 5 Revit Cleanup
 
 This page documents the tools found under this WWPTools panel.
 
 ## Project Cleaner
-Location: WWPTools > 5. Revit Cleanup > Project Cleaner
 
-![Project Cleaner icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/5.%20Revit%20Cleanup.panel/Revit%20Local%20File%20Cleaner.pushbutton/icon.png)
+Location: WWPTools > 5. Revit Cleanup > Project Cleaner\
+Screenshot:\
+\
+Purpose: Delete temp files, local files, and ACC caches.
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
-
-Purpose: Delete all Temp files, Local files and Caches. \nPlease close all your BIM360/ACC projects, and open an empty revit file before doing so.
 How to use:
-1. Run the tool from the WWPTools tab and follow any prompts.
-2. Review the results and undo if needed.
+
+{% stepper %}
+{% step %}
+### Close and save all active files
+
+Make sure no active documents are left unsaved.
+{% endstep %}
+
+{% step %}
+### Open an empty dummy file
+
+Open a blank Revit file to run the cleaner against.
+{% endstep %}
+
+{% step %}
+### Run Project Cleaner and follow prompts
+
+Execute the Project Cleaner tool and proceed through the on-screen prompts.
+{% endstep %}
+{% endstepper %}
+
+***
 
 ## Wipe Schema
-Location: WWPTools > 5. Revit Cleanup > Wipe Schema
 
-![Wipe Schema icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/5.%20Revit%20Cleanup.panel/Wipe%20Schema.pushbutton/icon.png)
+Location: WWPTools > 5. Revit Cleanup > Wipe Schema\
+Screenshot:\
+\
+Purpose: Remove stale or extra Revit schema data.
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
-
-Purpose: Wipe Extra Schema for Revit 2024
 How to use:
-1. Run the tool from the WWPTools tab and follow any prompts.
-2. Review the results and undo if needed.
+
+{% stepper %}
+{% step %}
+### Run the tool
+
+Launch Wipe Schema.
+{% endstep %}
+
+{% step %}
+### Follow prompts
+
+Proceed through the on-screen prompts to complete the operation.
+{% endstep %}
+{% endstepper %}
+

@@ -1,317 +1,638 @@
-# 3. Project Management
+﻿---
+description: >-
+  Reference for WWPTools project-wide utilities (parameters, type renaming,
+  filter/template copying, sheet scale updates, door/fire rating tools, and
+  marketing view generation).
+icon: diagram-project
+---
+
+# 3 Project Management
 
 This page documents the tools found under this WWPTools panel.
 
-## Copy Color Scheme
-Location: WWPTools > 3. Project Management > Copy Color Scheme
+<figure><img src="../../../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
 
-![Copy Color Scheme icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/CopyColorScheme.pushbutton/icon.png)
+***
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+## Tool reference
 
-Purpose: Copy Color scheme from one to others
-How to use:
-1. Run the tool from the WWPTools tab and follow any prompts.
-2. Review the results and undo if needed.
+### Copy Color Scheme
 
-## Copy Parameter
-Location: WWPTools > 3. Project Management > Copy Parameter
+<figure><img src="../../../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-![Copy Parameter icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/CopyParameter.pushbutton/icon.png)
+Location: `WWPTools > 3. Project Management > Copy Color Scheme`\
+Purpose: Copy color scheme settings from one scheme to another.
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+#### How to use
 
-Purpose: Copy and Paste Parameter value from source to target.(same elements)
-How to use:
-1. Run the tool from the WWPTools tab and follow any prompts.
-2. Review the results and undo if needed.
+{% stepper %}
+{% step %}
+### Select schemes
 
-## Parking Count in Room
-Location: WWPTools > 3. Project Management > Parking Count in Room
+Select the source scheme and the target scheme.
 
-![Parking Count in Room icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/ParkingtoRoom.pushbutton/icon.png)
+<figure><img src="../../../../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+<figure><img src="../../../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
-Purpose: Publish Parking elements count to associated rooms in CURRENT VIEW
-How to use:
-1. Open the target view you want to affect.
-2. Run the tool from the WWPTools tab and follow any prompts.
-3. Review the results and undo if needed.
+<figure><img src="../../../../.gitbook/assets/image (10).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-## Replace Type Name
-Location: WWPTools > 3. Project Management > Replace Type Name
+{% step %}
+### Copy
 
-![Replace Type Name icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/FindReplaceTypeName.pushbutton/icon.png)
+Run the tool to copy the settings.
+{% endstep %}
+{% endstepper %}
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+<figure><img src="../../../../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
 
-Purpose: Find and replace text from Type Name.
-How to use:
-1. Run the tool from the WWPTools tab and follow any prompts.
-2. Review the results and undo if needed.
+***
 
-## Sheet Scale Updater
-Location: WWPTools > 3. Project Management > Sheet Scale Updater
+### Copy Parameter
 
-![Sheet Scale Updater icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/SheetScaleUpdater.pushbutton/icon.png)
+<figure><img src="../../../../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+Location: `WWPTools > 3. Project Management > Copy Parameter`\
+Purpose: Copy values from one instance parameter to another, with optional find/replace.
 
-Purpose: Update titleblock Sheet Scale parameter from sheet views
-How to use:
-1. Have the target sheet(s) available or selected as prompted.
-2. Run the tool from the WWPTools tab and follow any prompts.
-3. Review the results and undo if needed.
+#### How to use
 
-## AutoFill WWP_Area (Pulldown)
+{% stepper %}
+{% step %}
+### Select elements
 
-![AutoFill WWP_Area icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/WWP_Area.pulldown/icon.png)
+Select the elements to update.
 
-Purpose: Group of related tools.
+<figure><img src="../../../../.gitbook/assets/image (16).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-### AutoFill ALL WWP_Area
-Location: WWPTools > 3. Project Management > AutoFill WWP_Area > AutoFill ALL WWP_Area
+{% step %}
+### Set source + target
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+Enter the source and target parameter names.
 
-Purpose: Download ALL WWP Standard data, based on Unit Type
-How to use:
-1. Run the tool from the WWPTools tab and follow any prompts.
-2. Review the results and undo if needed.
+<figure><img src="../../../../.gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-### AutoFill Selected WWP_Area
-Location: WWPTools > 3. Project Management > AutoFill WWP_Area > AutoFill Selected WWP_Area
+{% step %}
+### (Optional) Find/replace
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+Enter find/replace strings to transform values during the copy.
+{% endstep %}
 
-Purpose: Download Selected WWP Standard data, based on Unit Type
-How to use:
-1. Select the target elements before running the tool.
-2. Run the tool from the WWPTools tab and follow any prompts.
-3. Review the results and undo if needed.
+{% step %}
+### Write values
 
-## Copy Filters (Pulldown)
+Click **Set Values**.
 
-![Copy Filters icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/CopyFilter.pulldown/icon.png)
+<figure><img src="../../../../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
 
-Purpose: Copy filter graphic overrides from one template to another
+***
 
-### Copy Current Filters to Multiple Templates
-Location: WWPTools > 3. Project Management > Copy Filters > Copy Current Filters to Multiple Templates
+### Parking Count in Room
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+<figure><img src="../../../../.gitbook/assets/image (29).png" alt=""><figcaption></figcaption></figure>
 
-Purpose: Copy filter graphic overrides from current view to Multiple Templates
-How to use:
-1. Open the target view you want to affect.
-2. Run the tool from the WWPTools tab and follow any prompts.
-3. Review the results and undo if needed.
+Location: `WWPTools > 3. Project Management > Parking Count in Room`\
+Purpose: Count parking by room and populate the parking occupancy room tag.
 
-### Copy Filters to Current View
-Location: WWPTools > 3. Project Management > Copy Filters > Copy Filters to Current View
+#### How to use
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+{% stepper %}
+{% step %}
+### Prepare parking families
 
-Purpose: Copy filter graphic overrides from one template to Current View
-How to use:
-1. Open the target view you want to affect.
-2. Run the tool from the WWPTools tab and follow any prompts.
-3. Review the results and undo if needed.
+Fill the required parameters on the parking families.
+{% endstep %}
 
-### Copy Filters to Template
-Location: WWPTools > 3. Project Management > Copy Filters > Copy Filters to Template
+{% step %}
+### Run
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+Select a room and run the tool.
 
-Purpose: Copy filter graphic overrides from one template to another
-How to use:
-1. Run the tool from the WWPTools tab and follow any prompts.
-2. Review the results and undo if needed.
+<figure><img src="../../../../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-## Door Tool (Pulldown)
+{% step %}
+### Verify
 
-![Door Tool icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/DoorTool.pulldown/icon.png)
+Confirm the tag family `_WWP_A_RoomTag_ParkingOccupancy` is populated.
+{% endstep %}
+{% endstepper %}
 
-Purpose: Useful tool for Doors
+***
 
-### Door Type Duplicator
-Location: WWPTools > 3. Project Management > Door Tool > Door Type Duplicator
+### Replace Type Name
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+<figure><img src="../../../../.gitbook/assets/image (30).png" alt=""><figcaption></figcaption></figure>
 
-Purpose: Choose the Door type you like, then hit set Value. if you want to create customized door size, choose custom instead.
-How to use:
-1. Make sure door elements are available in the active view or selection.
-2. Run the tool from the WWPTools tab and follow any prompts.
-3. Review the results and undo if needed.
+Location: `WWPTools > 3. Project Management > Replace Type Name`\
+Purpose: Batch rename type names using find/replace.
 
-### Get Door Number from Room
-Location: WWPTools > 3. Project Management > Door Tool > Get Door Number from Room
+<figure><img src="../../../../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+#### How to use
 
-Purpose: Get door numbers on Mark from its hosted ToRoom Number. if the door is reading the wrong room, make sure the door is hosted on the right side of the wall
-How to use:
-1. Make sure door elements are available in the active view or selection.
-2. Make sure the target wall elements are visible in the active view or selection.
-3. Run the tool from the WWPTools tab and follow any prompts.
-4. Review the results and undo if needed.
+{% stepper %}
+{% step %}
+### Set find/replace
 
-### Publish Fire Rating to Doors
-Location: WWPTools > 3. Project Management > Door Tool > Publish Fire Rating to Doors
+Enter the search text and replacement text.
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+<figure><img src="../../../../.gitbook/assets/image (19).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-Purpose: Publish Fire Rating from Hosted Wall to Selected Doors
-How to use:
-1. Select the target elements before running the tool.
-2. Make sure door elements are available in the active view or selection.
-3. Make sure the target wall elements are visible in the active view or selection.
-4. Run the tool from the WWPTools tab and follow any prompts.
-5. Review the results and undo if needed.
+{% step %}
+### Run
 
-### Select Doors in View
-Location: WWPTools > 3. Project Management > Door Tool > Select Doors in View
+Run the tool and wait for the result.
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+<figure><img src="../../../../.gitbook/assets/image (20).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
 
-Purpose: Select all doors in current view
-How to use:
-1. Open the target view you want to affect.
-2. Make sure door elements are available in the active view or selection.
-3. Run the tool from the WWPTools tab and follow any prompts.
-4. Review the results and undo if needed.
+***
 
-## Fire Rating Tool (Pulldown)
+### Sheet Scale Updater
 
-![Fire Rating Tool icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/Firerating.pulldown/icon.png)
+<figure><img src="../../../../.gitbook/assets/image (31).png" alt=""><figcaption></figcaption></figure>
 
-Purpose: Create lines from fire rating of walls based on their center lines
+Location: `WWPTools > 3. Project Management > Sheet Scale Updater`\
+Purpose: Update the titleblock **Sheet Scale** parameter from the views placed on a sheet.
 
-### Clear All fire rating lines in Current View
-Location: WWPTools > 3. Project Management > Fire Rating Tool > Clear All fire rating lines in Current View
+#### How to use
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+{% stepper %}
+{% step %}
+### Prepare
 
-Purpose: Clear lines from fire rating for ALL walls on current view based on their center lines
-How to use:
-1. Open the target view you want to affect.
-2. Make sure the target wall elements are visible in the active view or selection.
-3. Run the tool from the WWPTools tab and follow any prompts.
-4. Review the results and undo if needed.
+Make sure your titleblock contains the `WWP_ScaleBar` family.
 
-### Convert Lines to Detail Items
-Location: WWPTools > 3. Project Management > Fire Rating Tool > Convert Lines to Detail Items
+Have the target sheet(s) open or selected when prompted.
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+<figure><img src="../../../../.gitbook/assets/image (21).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-Purpose: Clear lines from fire rating for ALL walls on current view based on their center lines
-How to use:
-1. Open the target view you want to affect.
-2. Make sure the target wall elements are visible in the active view or selection.
-3. Run the tool from the WWPTools tab and follow any prompts.
-4. Review the results and undo if needed.
+{% step %}
+### Run
 
-### Create Fire Rating Lines for ALL walls in Current View
-Location: WWPTools > 3. Project Management > Fire Rating Tool > Create Fire Rating Lines for ALL walls in Current View
+Run the tool and follow the prompts.
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+<figure><img src="../../../../.gitbook/assets/image (22).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
 
-Purpose: Create lines from fire rating for ALL walls on current view based on their center lines; Parameter will be set on 'FRR Walls', and Parameter should be formated as Number+HR, such as 0HR,1.5HR,3/4HR,2HR,3HR,1HR
-How to use:
-1. Open the target view you want to affect.
-2. Make sure the target wall elements are visible in the active view or selection.
-3. Run the tool from the WWPTools tab and follow any prompts.
-4. Review the results and undo if needed.
+The scale bar updates on the sheet(s).
 
-### Create Fire Rating Lines for All walls in views with FRR indicator
-Location: WWPTools > 3. Project Management > Fire Rating Tool > Create Fire Rating Lines for All walls in views with FRR indicator
+<figure><img src="../../../../.gitbook/assets/image (24).png" alt=""><figcaption></figcaption></figure>
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+If a sheet has multiple views with different scales, the scale bar shows **Varies**.
 
-Purpose: Clear lines from fire rating for ALL walls on current view based on their center lines
-How to use:
-1. Open the target view you want to affect.
-2. Make sure the target wall elements are visible in the active view or selection.
-3. Run the tool from the WWPTools tab and follow any prompts.
-4. Review the results and undo if needed.
+![](<../../../../.gitbook/assets/image (26).png>)<br>
 
-### Create Fire Rating Lines for Selected walls in Current View
-Location: WWPTools > 3. Project Management > Fire Rating Tool > Create Fire Rating Lines for Selected walls in Current View
+***
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+### Copy Filters (Pulldown)
 
-Purpose: Create lines from fire rating for Selected walls on current view based on their center lines
-How to use:
-1. Open the target view you want to affect.
-2. Select the target elements before running the tool.
-3. Make sure the target wall elements are visible in the active view or selection.
-4. Run the tool from the WWPTools tab and follow any prompts.
-5. Review the results and undo if needed.
+<figure><img src="../../../../.gitbook/assets/image (28).png" alt=""><figcaption></figcaption></figure>
 
-### Create Non-Rated Line for ALL walls in Current View
-Location: WWPTools > 3. Project Management > Fire Rating Tool > Create Non-Rated Line for ALL walls in Current View
+Purpose: Copy filter graphic overrides between views and view templates.
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+<figure><img src="../../../../.gitbook/assets/image (27).png" alt=""><figcaption></figcaption></figure>
 
-Purpose: Create lines from fire rating for ALL walls regardless of wall settings in current view
-How to use:
-1. Open the target view you want to affect.
-2. Make sure the target wall elements are visible in the active view or selection.
-3. Run the tool from the WWPTools tab and follow any prompts.
-4. Review the results and undo if needed.
+#### Copy Current Filters to Multiple Templates
 
-## Marketing View Maker (Pulldown)
+Location: `WWPTools > 3. Project Management > Copy Filters > Copy Current Filters to Multiple Templates`\
+Purpose: Copy filter graphic overrides from the current view to multiple templates.
 
-![Marketing View Maker icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/Suite%20Plan%20Tool.pulldown/icon.png)
+**How to use**
 
-Purpose: Create marketing views (* Only works on Revit 2023, Revit 2024 + )
+{% stepper %}
+{% step %}
+### Open source view
 
-### Make MULTIPLE KeyPlans from Selected Area
-Location: WWPTools > 3. Project Management > Marketing View Maker > Make MULTIPLE KeyPlans from Selected Area
+Open the view that contains the desired filter overrides.
+{% endstep %}
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+{% step %}
+### Run
 
-Purpose: Create Keyplans from selections with filled region on ONE view - separated based on their area number
-How to use:
-1. Run the tool from the WWPTools tab and follow any prompts.
-2. Review the results and undo if needed.
+Run the tool and follow the prompts.
+{% endstep %}
+{% endstepper %}
 
-### Make Single Suite (Recommended)
-Location: WWPTools > 3. Project Management > Marketing View Maker > Make Single Suite (Recommended)
+#### Copy Filters to Current View
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+Location: `WWPTools > 3. Project Management > Copy Filters > Copy Filters to Current View`\
+Purpose: Copy filter graphic overrides from a view template into the current view.
 
-Purpose: Select an single suite area and the associated door; Run the tool and select corresponding templates; Then, check the views and sheets under C1 schedule and shift the viewports to the right place on titleblock.
-How to use:
-1. Have the target sheet(s) available or selected as prompted.
-2. Make sure door elements are available in the active view or selection.
-3. Run the tool from the WWPTools tab and follow any prompts.
-4. Review the results and undo if needed.
+<figure><img src="../../../../.gitbook/assets/image (32).png" alt=""><figcaption></figcaption></figure>
 
-## Project Stat Manager (Pulldown)
+**How to use**
 
-![Project Stat Manager icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/3.%20Project%20Management.panel/ProjectStat.pulldown/icon.png)
+{% stepper %}
+{% step %}
+### Open target view
 
-Purpose: Manage the stat in the project, and export the schedules.
+Open the view you want to update.
+{% endstep %}
 
-### Projectsetup
-Location: WWPTools > 3. Project Management > Project Stat Manager > Projectsetup
+{% step %}
+### Run
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+Run the tool and follow the prompts.
+{% endstep %}
+{% endstepper %}
 
-Purpose: No tooltip is defined yet.
-How to use:
-1. Run the tool from the WWPTools tab and follow any prompts.
-2. Review the results and undo if needed.
+#### Copy Filters to Template
 
-### UpdateStats
-Location: WWPTools > 3. Project Management > Project Stat Manager > UpdateStats
+Location: `WWPTools > 3. Project Management > Copy Filters > Copy Filters to Template`\
+Purpose: Copy filter graphic overrides from one view template to another.
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+**How to use**
 
-Purpose: No tooltip is defined yet.
-How to use:
-1. Run the tool from the WWPTools tab and follow any prompts.
-2. Review the results and undo if needed.
+{% stepper %}
+{% step %}
+### Run
+
+Run the tool and follow the prompts.
+
+<figure><img src="../../../../.gitbook/assets/image (33).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+***
+
+### Door Tool (Pulldown)
+
+<figure><img src="../../../../.gitbook/assets/image (319).png" alt=""><figcaption></figcaption></figure>
+
+Purpose: Bulk edit door data and types.
+
+#### Door Type Duplicator
+
+Location: `WWPTools > 3. Project Management > Door Tool > Door Type Duplicator`\
+Purpose: Duplicate a selected door type with specified dimensions.
+
+**How to use**
+
+{% stepper %}
+{% step %}
+### Prepare
+
+Make sure door elements are available in the active view or selection.
+
+<figure><img src="../../../../.gitbook/assets/image (320).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Run
+
+Run the tool and follow the prompts.
+{% endstep %}
+{% endstepper %}
+
+#### Get Door Number from Room
+
+Location: `WWPTools > 3. Project Management > Door Tool > Get Door Number from Room`\
+Purpose: Write door numbers from **To Room** values into the door **Mark**.
+
+<figure><img src="../../../../.gitbook/assets/image (321).png" alt=""><figcaption></figcaption></figure>
+
+**How to use**
+
+{% stepper %}
+{% step %}
+### Prepare
+
+Make sure door elements are available in the active view or selection.
+{% endstep %}
+
+{% step %}
+### Run
+
+Run the tool and follow prompts.
+
+Rooms with multiple doors get automatic suffixes: `104A`, `104B`, `104C`, etc.
+
+<figure><img src="../../../../.gitbook/assets/image (324).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+{% hint style="warning" %}
+This overwrites **all doors** in the project.\
+It does not work for **doors inside model groups**.
+{% endhint %}
+
+#### Publish Fire Rating to Doors
+
+Location: `WWPTools > 3. Project Management > Door Tool > Publish Fire Rating to Doors`\
+Purpose: Copy wall fire rating (FRR) to a door parameter.
+
+<figure><img src="../../../../.gitbook/assets/image (325).png" alt=""><figcaption></figcaption></figure>
+
+**How to use**
+
+{% stepper %}
+{% step %}
+### Select elements
+
+Select the target doors and their host walls.
+
+<figure><img src="../../../../.gitbook/assets/image (326).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Set source parameter
+
+Enter the wall parameter name.\
+Example: `FRR`.
+
+<figure><img src="../../../../.gitbook/assets/image (327).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Run
+
+Run the tool and follow prompts.
+
+The door parameter (example: **FRR Walls**) updates automatically and can be scheduled.
+{% endstep %}
+{% endstepper %}
+
+#### Select Doors in View
+
+Location: `WWPTools > 3. Project Management > Door Tool > Select Doors in View`\
+Purpose: Select all doors in the current view.
+
+**How to use**
+
+{% stepper %}
+{% step %}
+### Open target view
+
+Open the view you want to affect.
+{% endstep %}
+
+{% step %}
+### Run
+
+Run the tool.\
+All doors in the current view will be selected.
+{% endstep %}
+{% endstepper %}
+
+***
+
+### Fire Rating Tool (Pulldown)
+
+<figure><img src="../../../../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
+
+Purpose: Create or clear fire rating detail lines for walls.
+
+#### Clear All Fire Rating Lines in Current View
+
+Location: `WWPTools > 3. Project Management > Fire Rating Tool > Clear All fire rating lines in Current View`\
+Purpose: Clear all auto-generated fire rating lines in the current view.
+
+**How to use**
+
+{% stepper %}
+{% step %}
+### Open target view
+
+Open the view you want to clean.
+{% endstep %}
+
+{% step %}
+### Run
+
+Run the tool and follow prompts.\
+All fire rating lines will be cleared.
+
+<figure><img src="../../../../.gitbook/assets/image (329).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+#### Convert Lines to Detail Items
+
+Location: `WWPTools > 3. Project Management > Fire Rating Tool > Convert Lines to Detail Items`\
+Purpose: Convert rated detail lines into line-based detail components.
+
+Use this when you want the rating graphics as a family, not detail lines.
+
+<figure><img src="../../../../.gitbook/assets/image (337).png" alt=""><figcaption></figcaption></figure>
+
+**How to use**
+
+{% stepper %}
+{% step %}
+### Load family
+
+Load: `N:\Library\Design Software\Autodesk\Revit\Families\Annotations\Families\WWP_FireRating_FRR Line Based.rfa`.
+
+<figure><img src="../../../../.gitbook/assets/image (336).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Run
+
+Run the tool and follow prompts.
+{% endstep %}
+{% endstepper %}
+
+<figure><img src="../../../../.gitbook/assets/image (330).png" alt=""><figcaption></figcaption></figure>
+
+#### Create Fire Rating Lines for ALL Walls in Current View
+
+Location: `WWPTools > 3. Project Management > Fire Rating Tool > Create Fire Rating Lines for ALL walls in Current View`\
+Purpose: Create rated lines based on wall FRR values.
+
+**How to use**
+
+{% stepper %}
+{% step %}
+### Open target view
+
+Open the view you want to affect.
+
+<figure><img src="../../../../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Run
+
+Run the tool and follow prompts.\
+All walls with a value in the shared parameter `FRR` receive a fire rating detail line.
+
+<figure><img src="../../../../.gitbook/assets/image (332).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+{% hint style="info" %}
+Accepted FRR values: `0HR`, `.75HR`, `1HR`, `1.5HR`, `2HR`, `3HR`.
+{% endhint %}
+
+<figure><img src="../../../../.gitbook/assets/image (333).png" alt=""><figcaption></figcaption></figure>
+
+#### Create Fire Rating Lines for All Walls in Views with FRR Indicator
+
+Location: `WWPTools > 3. Project Management > Fire Rating Tool > Create Fire Rating Lines for All walls in views with FRR indicator`\
+Purpose: Create fire rating lines for all views that end with `FRR`.
+
+**How to use**
+
+{% stepper %}
+{% step %}
+### Run
+
+Run the tool and follow prompts.
+
+<figure><img src="../../../../.gitbook/assets/image (356).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Wait
+
+Wait for results. now all views with "FRR" will be updated with fire rating detail lines.
+
+<figure><img src="../../../../.gitbook/assets/image (357).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+#### Create Fire Rating Lines for Selected Walls in Current View
+
+Location: `WWPTools > 3. Project Management > Fire Rating Tool > Create Fire Rating Lines for Selected walls in Current View`\
+Purpose: Create rated lines for selected walls.
+
+**How to use**
+
+{% stepper %}
+{% step %}
+### Select walls
+
+Select walls in the current view.
+{% endstep %}
+
+{% step %}
+### Run
+
+Run the tool and follow prompts.
+{% endstep %}
+{% endstepper %}
+
+#### Create Non-Rated Line for ALL Walls in Current View
+
+Location: `WWPTools > 3. Project Management > Fire Rating Tool > Create Non-Rated Line for ALL walls in Current View`\
+Purpose: Create solid centerline detail lines for all walls, regardless of FRR values.
+
+**How to use**
+
+{% stepper %}
+{% step %}
+### Open target view
+
+Open the view you want to affect.
+{% endstep %}
+
+{% step %}
+<figure><img src="../../../../.gitbook/assets/image (334).png" alt=""><figcaption></figcaption></figure>
+
+### Run
+
+Run the tool and follow prompts.\
+All walls generate non-rated lines.\
+Use this for early design stages only.
+
+<figure><img src="../../../../.gitbook/assets/image (335).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+***
+
+### Marketing View Maker (Pulldown)
+
+<figure><img src="../../../../.gitbook/assets/image (338).png" alt=""><figcaption></figcaption></figure>
+
+Purpose: Create marketing blackline views and sheets from selected areas and doors.
+
+#### Make MULTIPLE KeyPlans from Selected Area
+
+Location: `WWPTools > 3. Project Management > Marketing View Maker > Make MULTIPLE KeyPlans from Selected Area`\
+Purpose: Create multiple keyplans based on selected areas.
+
+**How to use**
+
+{% stepper %}
+{% step %}
+### Select areas
+
+Select one or more areas.
+{% endstep %}
+
+{% step %}
+### Run
+
+Run the tool and follow prompts.\
+It creates keyplans using your templates and shades the selected area.
+
+<figure><img src="../../../../.gitbook/assets/image (345).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+#### Make Single Suite (Recommended)
+
+Location: `WWPTools > 3. Project Management > Marketing View Maker > Make Single Suite (Recommended)`\
+Purpose: Create a suite blackline view and sheet from a selected area and entry door.
+
+**How to use**
+
+{% stepper %}
+{% step %}
+### Select inputs
+
+Select an area and its entry door.
+
+<figure><img src="../../../../.gitbook/assets/image (339).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Choose templates
+
+Run the tool and follow prompts.\
+Select your suite view template, keyplan template, and titleblock family.
+
+<figure><img src="../../../../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Auto-fill
+
+The tool auto-fills data based on the area properties.
+
+<figure><img src="../../../../.gitbook/assets/image (341).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Generate sheet
+
+The tool generates the sheet based on the selected door direction.
+
+<figure><img src="../../../../.gitbook/assets/image (343).png" alt=""><figcaption></figcaption></figure>
+
+With templates set correctly, the view is auto-cropped and rotated so the entrance door faces down.\
+It also reads the area and fills the sheet property for **Unit Area**.\
+The Imperial value is the converted version.
+
+<figure><img src="../../../../.gitbook/assets/image (344).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+Notes:
+
+* Creates backup sheets with `- bak` suffix if sheets already exist.
+* Auto-crops and rotates to align the door direction.
+

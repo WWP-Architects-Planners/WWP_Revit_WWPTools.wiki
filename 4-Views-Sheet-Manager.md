@@ -1,139 +1,326 @@
-# 4. Views Sheet Manager
+﻿---
+description: >-
+  Reference for WWPTools utilities to duplicate/rename views, export schedules,
+  renumber sheets, purge unused views, and manage sheets in bulk.
+icon: table-cells-large
+---
 
-This page documents the tools found under this WWPTools panel.
+# 4 Views Sheet Manager
 
-## Duplicate Views
-Location: WWPTools > 4. Views Sheet Manager > Duplicate Views
+This page documents the tools found in this WWPTools panel.
 
-![Duplicate Views icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4.%20Views%20Sheet%20Manager.panel/DuplicateView.pushbutton/icon.png)
+<figure><img src="../../../../.gitbook/assets/image (346).png" alt=""><figcaption></figcaption></figure>
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+***
 
-Purpose: dupilicate selected views with new name, you can choose a text to replace with new name. if you leave it empty, it will be just '- copy'
-How to use:
-1. Select the target elements before running the tool.
-2. Run the tool from the WWPTools tab and follow any prompts.
-3. Review the results and undo if needed.
+## Tool reference
 
-## Replace View Name
-Location: WWPTools > 4. Views Sheet Manager > Replace View Name
+### Duplicate Views
 
-![Replace View Name icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4.%20Views%20Sheet%20Manager.panel/FindReplaceName.pushbutton/icon.png)
+<figure><img src="../../../../.gitbook/assets/image (347).png" alt=""><figcaption></figcaption></figure>
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+Location: `WWPTools > 4. Views Sheet Manager > Duplicate Views`\
+Purpose: Duplicate selected views and bulk update the new view names.
 
-Purpose: Find and replace text from Element.name, such as view names, type names, etc.
-How to use:
-1. Run the tool from the WWPTools tab and follow any prompts.
-2. Review the results and undo if needed.
+#### How to use
 
-## Schedules to Excel/CSV
-Location: WWPTools > 4. Views Sheet Manager > Schedules to Excel/CSV
+{% stepper %}
+{% step %}
+### Select views
 
-![Schedules to Excel/CSV icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4.%20Views%20Sheet%20Manager.panel/Export2Ex.pushbutton/icon.png)
+Select the views you want to duplicate.
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+<figure><img src="../../../../.gitbook/assets/image (348).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-Purpose: Publish existing schedules to excel file sheets or csv files.
-How to use:
-1. Have the target sheet(s) available or selected as prompted.
-2. Prepare the Excel file you want to import or export.
-3. Choose a folder for CSV output when prompted.
-4. Run the tool from the WWPTools tab and follow any prompts.
-5. Review the results and undo if needed.
+{% step %}
+### Set find text (optional)
 
-## Sheets Renumber
-Location: WWPTools > 4. Views Sheet Manager > Sheets Renumber
+Enter the text to replace.\
+Leave blank if you do not need find/replace.
 
-![Sheets Renumber icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4.%20Views%20Sheet%20Manager.panel/SheetReNumber.pushbutton/icon.png)
+<figure><img src="../../../../.gitbook/assets/image (350).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+{% step %}
+### Set replacement or suffix
 
-Purpose: Renumber selected set of Sheets
-How to use:
-1. Select the target elements before running the tool.
-2. Have the target sheet(s) available or selected as prompted.
-3. Run the tool from the WWPTools tab and follow any prompts.
-4. Review the results and undo if needed.
+Enter the replacement text or the suffix to append.
 
-## Purge Views/Sheets (Pulldown)
+<figure><img src="../../../../.gitbook/assets/image (351).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-![Purge Views/Sheets icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4.%20Views%20Sheet%20Manager.panel/DeleteViews.pulldown/icon.png)
+{% step %}
+### Choose duplicate mode and run
 
-Purpose: Cleanup the Documents for Views not on Sheet & Selected Sheets
+Choose the duplicate option and run the tool.
 
-### Clean Selected Sheet sets & Views
-Location: WWPTools > 4. Views Sheet Manager > Purge Views/Sheets > Clean Selected Sheet sets & Views
+<figure><img src="../../../../.gitbook/assets/image (352).png" alt=""><figcaption></figcaption></figure>
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+<figure><img src="../../../../.gitbook/assets/image (355).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
 
-Purpose: Cleanup The Documents For Views Not On Sheet & Selected Sheets
-How to use:
-1. Select the target elements before running the tool.
-2. Have the target sheet(s) available or selected as prompted.
-3. Run the tool from the WWPTools tab and follow any prompts.
-4. Review the results and undo if needed.
+***
 
-### Delete Unused Views
-Location: WWPTools > 4. Views Sheet Manager > Purge Views/Sheets > Delete Unused Views
+### Replace View Name (Bulk Views Renamer)
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+<figure><img src="../../../../.gitbook/assets/image (358).png" alt=""><figcaption></figcaption></figure>
 
-Purpose: cleanup all the views that are not on sheets
-How to use:
-1. Have the target sheet(s) available or selected as prompted.
-2. Run the tool from the WWPTools tab and follow any prompts.
-3. Review the results and undo if needed.
+Location: `WWPTools > 4. Views Sheet Manager > Replace View Name`\
+Purpose: Find and replace text in view names, with optional prefix/suffix.
 
-## Sheets Manager (Pulldown)
+#### How to use
 
-![Sheets Manager icon](https://raw.githubusercontent.com/jason-svn/WWPTools/main/WWPTools.extension/WWPTools.tab/4.%20Views%20Sheet%20Manager.panel/SheetManager.pulldown/icon.png)
+{% stepper %}
+{% step %}
+### Set find/replace
 
-Purpose: Sheet duplicate or delete
+Enter the search text and replacement text.
 
-### Delete Current Selected Sheet and its views
-Location: WWPTools > 4. Views Sheet Manager > Sheets Manager > Delete Current Selected Sheet and its views
+<figure><img src="../../../../.gitbook/assets/image (377).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+{% step %}
+### Add prefix/suffix (optional)
 
-Purpose: delete all selected Sheets, and all views on it.
-How to use:
-1. Select the target elements before running the tool.
-2. Have the target sheet(s) available or selected as prompted.
-3. Run the tool from the WWPTools tab and follow any prompts.
-4. Review the results and undo if needed.
+Add a prefix or suffix if needed.
 
-### Delete Sheets and its views from list
-Location: WWPTools > 4. Views Sheet Manager > Sheets Manager > Delete Sheets and its views from list
+<figure><img src="../../../../.gitbook/assets/image (376).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+{% step %}
+### Run the tool and review results
 
-Purpose: delete all selected Sheets, and all views on it.
-How to use:
-1. Select the target elements before running the tool.
-2. Have the target sheet(s) available or selected as prompted.
-3. Run the tool from the WWPTools tab and follow any prompts.
-4. Review the results and undo if needed.
+Run the tool and review the results.
 
-### Delete Views from Current Sheet
-Location: WWPTools > 4. Views Sheet Manager > Sheets Manager > Delete Views from Current Sheet
+<figure><img src="../../../../.gitbook/assets/image (378).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+***
 
-Purpose: Delete views from current sheet and also from project browser.
-How to use:
-1. Activate the sheet you want to modify.
-2. Run the tool from the WWPTools tab and follow any prompts.
-3. Review the results and undo if needed.
+### Schedules to Excel/CSV
 
-### Sheet Duplicator
-Location: WWPTools > 4. Views Sheet Manager > Sheets Manager > Sheet Duplicator
+<figure><img src="../../../../.gitbook/assets/image (364).png" alt=""><figcaption></figcaption></figure>
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Screenshot)
+Location: `WWPTools > 4. Views Sheet Manager > Schedules to Excel/CSV`\
+Purpose: Export schedules to an Excel host workbook or to CSV files.
 
-Purpose: Duplicate selected sheets from list
-How to use:
-1. Select the target elements before running the tool.
-2. Have the target sheet(s) available or selected as prompted.
-3. Run the tool from the WWPTools tab and follow any prompts.
-4. Review the results and undo if needed.
+#### How to use
+
+{% stepper %}
+{% step %}
+### Select schedules
+
+Select the schedules to export.
+
+<figure><img src="../../../../.gitbook/assets/image (365).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Choose output
+
+Choose either:
+
+* an Excel host file (for Excel output), or
+* a folder (for CSV output).
+
+<figure><img src="../../../../.gitbook/assets/image (366).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Run the tool and review exports
+
+Run the tool and review the exported files.
+
+<figure><img src="../../../../.gitbook/assets/image (367).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+{% hint style="info" %}
+After your first export, the tool remembers the last output location.\
+The file dialog opens to that location by default.
+{% endhint %}
+
+***
+
+### Sheets Renumber
+
+<figure><img src="../../../../.gitbook/assets/image (368).png" alt=""><figcaption></figcaption></figure>
+
+Location: `WWPTools > 4. Views Sheet Manager > Sheets Renumber`\
+Purpose: Renumber a selected set of sheets.
+
+#### How to use
+
+{% stepper %}
+{% step %}
+### Select sheets
+
+Select the target sheets.
+
+<figure><img src="../../../../.gitbook/assets/image (370).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Run the tool and follow prompts
+
+Run the tool and follow the prompts.
+
+<figure><img src="../../../../.gitbook/assets/image (373).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/image (374).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+***
+
+### Purge Views/Sheets (Pulldown)
+
+<figure><img src="../../../../.gitbook/assets/image (375).png" alt=""><figcaption></figcaption></figure>
+
+Purpose: Delete unused views and clean up sheets and views in bulk.
+
+#### Clean Selected Sheet Sets & Views
+
+Location: `WWPTools > 4. Views Sheet Manager > Purge Views/Sheets > Clean Selected Sheet Sets & Views`\
+Purpose: Clean views and sheets using the selected print set.
+
+{% stepper %}
+{% step %}
+### Select a sheet set and views
+
+Select the target sheet set and any views when prompted.
+{% endstep %}
+
+{% step %}
+### Run the tool
+
+Run the tool and follow the prompts.
+{% endstep %}
+{% endstepper %}
+
+#### Delete Unused Views
+
+Location: `WWPTools > 4. Views Sheet Manager > Purge Views/Sheets > Delete Unused Views`\
+Purpose: Delete views that are not placed on sheets.
+
+{% stepper %}
+{% step %}
+### Run the tool
+
+<figure><img src="../../../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Confirm deletion
+
+<figure><img src="../../../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+***
+
+### Sheets Manager (Pulldown)
+
+<figure><img src="../../../../.gitbook/assets/image (379).png" alt=""><figcaption></figcaption></figure>
+
+Purpose: Duplicate or delete sheets and the views placed on them.
+
+#### Delete Current Selected Sheet and its Views
+
+Location: `WWPTools > 4. Views Sheet Manager > Sheets Manager > Delete Current Selected Sheet and its Views`\
+Purpose: Delete selected sheets and all views on them.
+
+{% stepper %}
+{% step %}
+### Select sheets
+
+Select the target sheets.
+{% endstep %}
+
+{% step %}
+### Run the tool
+
+Run the tool and follow the prompts.
+
+all views in the library and the current selected sheet will be deleted.
+{% endstep %}
+{% endstepper %}
+
+{% hint style="info" %}
+Open sheets will not be deleted.
+{% endhint %}
+
+#### Delete Sheets and its Views from List
+
+Location: `WWPTools > 4. Views Sheet Manager > Sheets Manager > Delete Sheets and its Views from List`\
+Purpose: Delete selected sheets and all views on them.
+
+{% stepper %}
+{% step %}
+### Select sheets
+
+Select the target sheets from the list.
+
+<figure><img src="../../../../.gitbook/assets/image (380).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Run the tool
+
+Run the tool and follow the prompts.
+{% endstep %}
+{% endstepper %}
+
+{% hint style="info" %}
+Open sheets will not be deleted.
+{% endhint %}
+
+#### Delete Views from Current Sheet
+
+Location: `WWPTools > 4. Views Sheet Manager > Sheets Manager > Delete Views from Current Sheet`\
+Purpose: Delete views from the current sheet and the project browser.
+
+{% stepper %}
+{% step %}
+### Activate sheet
+
+Open the sheet you want to modify.
+{% endstep %}
+
+{% step %}
+### Run the tool
+
+Run the tool and follow the prompts.
+{% endstep %}
+{% endstepper %}
+
+#### Sheet Duplicator
+
+Location: `WWPTools > 4. Views Sheet Manager > Sheets Manager > Sheet Duplicator`\
+Purpose: Duplicate selected sheets from a list.
+
+{% stepper %}
+{% step %}
+### Select sheets
+
+Select the target sheets.
+{% endstep %}
+
+{% step %}
+### Choose view duplication
+
+Choose whether to duplicate views placed on each sheet.
+
+<figure><img src="../../../../.gitbook/assets/image (382).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Run the tool
+
+Run the tool and follow the prompts.
+{% endstep %}
+{% endstepper %}
+
